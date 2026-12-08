@@ -69,6 +69,19 @@ class IQPuzzleApp {
     document
       .getElementById("btn-share")
       ?.addEventListener("click", () => this.shareResult());
+    document
+      .getElementById("btn-story-card")
+      ?.addEventListener("click", () => {
+        if (!this.results || !window.DopaBrainStoryCard) return;
+        window.DopaBrainStoryCard.downloadStoryCard({
+          slug: "iq-test",
+          lang: i18n.currentLang || "en",
+          title: i18n.t("app.title", "10-Puzzle Pattern Challenge"),
+          verdict: `${document.getElementById("score-value")?.textContent || this.results.puzzleScore} / 100`,
+          subtitle: document.getElementById("grade-desc")?.textContent || "",
+          quote: i18n.t("results.boundary", "")
+        });
+      });
     document.querySelectorAll("[data-related-route]").forEach((link) => {
       link.addEventListener("click", () => {
         const targetSlug = link.dataset.relatedRoute
