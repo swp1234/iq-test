@@ -1,4 +1,4 @@
-const CACHE_NAME = "iq-puzzle-v6-harmony26";
+const CACHE_NAME = "iq-puzzle-v7-bridge220";
 const APP_ROOT = new URL("./", self.location.href);
 const ASSETS = [
   "./",
