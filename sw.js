@@ -1,4 +1,4 @@
-const CACHE_NAME = "iq-puzzle-v9-bridge225";
+const CACHE_NAME = "iq-puzzle-v10-bridge225";
 const APP_ROOT = new URL("./", self.location.href);
 const ASSETS = [
   "./",
