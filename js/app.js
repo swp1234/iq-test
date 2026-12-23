@@ -307,11 +307,11 @@ class IQPuzzleApp {
     let rec;
     if (correct >= 7) {
       rec = {
-        route: "/stress-type/",
+        route: "/stress-check/",
         label: i18n.t("nextStep.highLabel", "Recommended Next Step"),
-        title: i18n.t("nextStep.highTitle", "Stress Resilience & Response Type"),
-        desc: i18n.t("nextStep.highDesc", "High fluid reasoning thrives under pressure. Explore your autonomic reaction to overload with a body heatmap in Stress Type."),
-        cta: i18n.t("nextStep.highCta", "Test Stress Type →")
+        title: i18n.t("nextStep.highTitle", "Stress Level Check"),
+        desc: i18n.t("nextStep.highDesc", "Measure your stress level"),
+        cta: i18n.t("nextStep.highCta", "Stress Level Check →")
       };
     } else if (correct >= 4) {
       rec = {

@@ -92,9 +92,9 @@
   },
   "nextStep": {
     "highLabel": "Önerilen sonraki adım",
-    "highTitle": "Bilişsel Dayanıklılık ve Stres Tipi",
-    "highDesc": "Yüksek akıl yürütme baskı altında nasıl çalışır? Vücut ısı haritasıyla stres tepkinizi keşfedin.",
-    "highCta": "Stres Tipini Keşfet →",
+    "highTitle": "Stres Seviyesi Kontrolü",
+    "highDesc": "Stres seviyenizi ölçün",
+    "highCta": "Stres Seviyesi Kontrolü →",
     "midLabel": "Önerilen sonraki adım",
     "midTitle": "Gelecekteki Benlik ve Stratejik Yolculuk",
     "midDesc": "Karar verme eğiliminizin liderlik, yaratıcılık veya özerklikle nasıl örtüştüğünü keşfedin.",
