@@ -88,7 +88,9 @@
     "stressCheck": "ストレス診断",
     "futureSelf": "未来の自分",
     "hspTest": "HSP診断",
-    "stressType": "ストレスタイプ"
+    "stressType": "ストレスタイプ",
+    "FutureSelfName": "10年後のあなた",
+    "CognitiveLoadLabName": "認知負荷・脳メモリ計算機"
   },
   "nextStep": {
     "highLabel": "おすすめの次の一歩",
@@ -113,5 +115,8 @@
     "book2Desc": "バーバラ・オークレー • 集中モードと拡散モードを切り替える効率的学習法。",
     "readPill": "書籍を見る ↗",
     "disclosure": "アフィリエイト表記：Amazonアソシエイトリンクです。購入があるとDopaBrainが紹介料を受け取りますが、追加費用はかかりません。"
+  },
+  "head": {
+    "name": "クイック IQテスト"
   }
 }

@@ -88,7 +88,9 @@
     "stressCheck": "Test de Estrés",
     "futureSelf": "Mi Yo Futuro",
     "hspTest": "Test PAS (HSP)",
-    "stressType": "Tipo de Estrés"
+    "stressType": "Tipo de Estrés",
+    "FutureSelfName": "10 Años en el Futuro",
+    "CognitiveLoadLabName": "Calculadora de Carga Cognitiva"
   },
   "nextStep": {
     "highLabel": "Siguiente paso recomendado",
@@ -113,5 +115,8 @@
     "book2Desc": "Barbara Oakley • Modos de pensamiento enfocado y difuso para dominar patrones.",
     "readPill": "Ver libro ↗",
     "disclosure": "Aviso de afiliación: como afiliado de Amazon, DopaBrain gana una comisión por las compras que cumplen los requisitos, sin coste adicional para ti."
+  },
+  "head": {
+    "name": "Prueba de IQ Rápida"
   }
 }

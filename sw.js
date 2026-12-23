@@ -1,4 +1,4 @@
-const CACHE_NAME = "iq-puzzle-v14-brain-theme";
+const CACHE_NAME = "iq-puzzle-v15-brain-theme";
 const APP_ROOT = new URL("./", self.location.href);
 const ASSETS = [
   "./",

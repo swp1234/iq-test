@@ -88,7 +88,9 @@
     "stressCheck": "Stres Testi",
     "futureSelf": "Gelecekteki Ben",
     "hspTest": "HSP Hassasiyet Testi",
-    "stressType": "Stres Tipi"
+    "stressType": "Stres Tipi",
+    "FutureSelfName": "10 Yıl Sonra",
+    "CognitiveLoadLabName": "Bilişsel Yük ve Zihin Bant Genişliği Ölçer"
   },
   "nextStep": {
     "highLabel": "Önerilen sonraki adım",
@@ -113,5 +115,8 @@
     "book2Desc": "Barbara Oakley • Örüntü hakimiyeti için odaklanmış ve dağınık düşünme modları.",
     "readPill": "Kitaba Bak ↗",
     "disclosure": "Satış ortaklığı bildirimi: DopaBrain, Amazon İş Ortağı olarak uygun alışverişlerden komisyon kazanır. Size ek maliyeti yoktur."
+  },
+  "head": {
+    "name": "Hızlı IQ Testi"
   }
 }

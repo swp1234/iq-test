@@ -88,7 +88,9 @@
     "stressCheck": "Stress Check",
     "futureSelf": "Future Self",
     "hspTest": "HSP Test",
-    "stressType": "Stress Type"
+    "stressType": "Stress Type",
+    "FutureSelfName": "10 Years From Now",
+    "CognitiveLoadLabName": "Cognitive Load & Bandwidth Calculator"
   },
   "nextStep": {
     "highLabel": "Recommended Next Step",
@@ -112,5 +114,8 @@
     "book2Desc": "Barbara Oakley, Ph.D. • Focused vs. diffuse problem-solving modes and pattern mastery.",
     "readPill": "View Book ↗",
     "disclosure": "Affiliate disclosure: As an Amazon Associate, DopaBrain earns from qualifying purchases, at no extra cost to you."
+  },
+  "head": {
+    "name": "Quick IQ Test"
   }
 }

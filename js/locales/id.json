@@ -88,7 +88,9 @@
     "stressCheck": "Tes Stres",
     "futureSelf": "Diri Masa Depan",
     "hspTest": "Tes HSP",
-    "stressType": "Tipe Stres"
+    "stressType": "Tipe Stres",
+    "FutureSelfName": "10 Tahun Kemudian",
+    "CognitiveLoadLabName": "Kalkulator Beban Kognitif & Fokus"
   },
   "nextStep": {
     "highLabel": "Langkah selanjutnya yang disarankan",
@@ -113,5 +115,8 @@
     "book2Desc": "Barbara Oakley • Mode berpikir fokus vs. menyebar untuk menguasai pola.",
     "readPill": "Lihat Buku ↗",
     "disclosure": "Info afiliasi: sebagai Associate Amazon, DopaBrain memperoleh komisi dari pembelian yang memenuhi syarat, tanpa biaya tambahan untuk Anda."
+  },
+  "head": {
+    "name": "Tes IQ Cepat"
   }
 }

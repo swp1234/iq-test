@@ -88,7 +88,9 @@
     "stressCheck": "스트레스 진단",
     "futureSelf": "미래의 나",
     "hspTest": "HSP 민감성 테스트",
-    "stressType": "스트레스 유형"
+    "stressType": "스트레스 유형",
+    "FutureSelfName": "10년 후의 나",
+    "CognitiveLoadLabName": "인지 부하·정신 대역폭 계산기"
   },
   "nextStep": {
     "highLabel": "추천 다음 단계",
@@ -113,5 +115,8 @@
     "book2Desc": "바바라 오클리 • 집중 모드와 확산 모드를 활용한 수리·패턴 문제 해결 전략.",
     "readPill": "도서 보기 ↗",
     "disclosure": "제휴 안내: 이 링크는 Amazon 제휴 링크이며, 구매 시 추가 비용 없이 DopaBrain이 수수료를 받습니다."
+  },
+  "head": {
+    "name": "빠른 IQ 테스트"
   }
 }

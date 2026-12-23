@@ -88,7 +88,9 @@
     "stressCheck": "Stresstest",
     "futureSelf": "Zukunfts-Ich",
     "hspTest": "HSP-Test",
-    "stressType": "Stress-Typ"
+    "stressType": "Stress-Typ",
+    "FutureSelfName": "In 10 Jahren",
+    "CognitiveLoadLabName": "Cognitive-Load- & Bandbreiten-Rechner"
   },
   "nextStep": {
     "highLabel": "Empfohlener nächster Schritt",
@@ -113,5 +115,8 @@
     "book2Desc": "Barbara Oakley, Ph.D. • Fokussiertes vs. diffuses Denken beim Lösen komplexer Aufgaben.",
     "readPill": "Buch ansehen ↗",
     "disclosure": "Hinweis zu Affiliate-Links: Als Amazon-Partner verdient DopaBrain an qualifizierten Käufen, ohne Mehrkosten für dich."
+  },
+  "head": {
+    "name": "Schneller IQ-Test"
   }
 }

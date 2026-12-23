@@ -88,7 +88,9 @@
     "stressCheck": "Test de Stress",
     "futureSelf": "Moi Futur",
     "hspTest": "Test HSP",
-    "stressType": "Type de Stress"
+    "stressType": "Type de Stress",
+    "FutureSelfName": "10 Ans Plus Tard",
+    "CognitiveLoadLabName": "Calculateur de Charge Cognitive"
   },
   "nextStep": {
     "highLabel": "Étape suivante recommandée",
@@ -113,5 +115,8 @@
     "book2Desc": "Barbara Oakley • Alterner pensée focalisée et pensée diffuse pour maîtriser les schémas.",
     "readPill": "Voir le livre ↗",
     "disclosure": "Liens affiliés : en tant que Partenaire Amazon, DopaBrain réalise un bénéfice sur les achats remplissant les conditions requises, sans surcoût pour vous."
+  },
+  "head": {
+    "name": "Test de QI Rapide"
   }
 }
