@@ -119,118 +119,73 @@
     </script>
     <script src="/portal/js/ad-loader.js"></script>
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
-      "@graph": [
+      "@type": "SoftwareApplication",
+      "name": "DopaBrain 10-Puzzle Challenge",
+      "applicationCategory": "GameApplication",
+      "operatingSystem": "Any",
+      "url": "https://dopabrain.com/iq-test/",
+      "dateModified": "2026-11-13",
+      "description": "A ten-question language-neutral number and symbol puzzle game measuring fluid reasoning across pattern, sequence, logic, and spatial domains.",
+      "inLanguage": [
+        "ko",
+        "en",
+        "ja",
+        "zh",
+        "hi",
+        "ru",
+        "es",
+        "pt",
+        "id",
+        "tr",
+        "de",
+        "fr"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
         {
-          "@type": "SoftwareApplication",
-          "name": "DopaBrain 10-Puzzle Challenge",
-          "applicationCategory": "GameApplication",
-          "operatingSystem": "Any",
-          "url": "https://dopabrain.com/iq-test/",
-          "dateModified": "2026-11-13",
-          "description": "A ten-question language-neutral number and symbol puzzle game measuring fluid reasoning across pattern, sequence, logic, and spatial domains.",
-          "inLanguage": [
-            "ko",
-            "en",
-            "ja",
-            "zh",
-            "hi",
-            "ru",
-            "es",
-            "pt",
-            "id",
-            "tr",
-            "de",
-            "fr"
-          ],
-          "offers": {
-            "@type": "Offer",
-            "price": "0",
-            "priceCurrency": "USD"
-          }
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://dopabrain.com/"
         },
         {
-          "@type": "BreadcrumbList",
-          "itemListElement": [
-            {
-              "@type": "ListItem",
-              "position": 1,
-              "name": "Home",
-              "item": "https://dopabrain.com/"
-            },
-            {
-              "@type": "ListItem",
-              "position": 2,
-              "name": "Tests",
-              "item": "https://dopabrain.com/#tests"
-            },
-            {
-              "@type": "ListItem",
-              "position": 3,
-              "name": "IQ Puzzle Challenge",
-              "item": "https://dopabrain.com/iq-test/"
-            }
-          ]
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Tests",
+          "item": "https://dopabrain.com/#tests"
         },
         {
-          "@type": "FAQPage",
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "Is this puzzle score an official IQ score?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "No. Standardized testing requires extensive clinical batteries with calibrated demographic cohorts. This is a lightweight educational puzzle measuring accuracy on ten abstract items."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Why are the questions language-neutral?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "By using only abstract geometric shapes, matrices, and numbers, the puzzles minimize linguistic and cultural biases, focusing on fluid reasoning across all 12 supported languages."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "What cognitive skills are involved?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "The tasks tap into fluid reasoning, working memory strategies, pattern completion, and deductive elimination."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Can puzzle performance improve with practice?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Yes. Regular engagement with abstract logic puzzles trains working memory strategies, structured hypothesis testing, and attention to subtle visual transformations."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Are my test responses private?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Completely private. All calculations run client-side in your web browser. Individual answers and scores are never transmitted or stored on external servers."
-              }
-            }
-          ]
-        },
-        {
-          "@type": "Organization",
-          "name": "DopaBrain",
-          "url": "https://dopabrain.com/",
-          "sameAs": [
-            "https://github.com/swp1234",
-            "https://dev.to/woodori1234max",
-            "https://disquiet.io/products/dopabrain"
-          ]
+          "@type": "ListItem",
+          "position": 3,
+          "name": "IQ Puzzle Challenge",
+          "item": "https://dopabrain.com/iq-test/"
         }
       ]
+    },
+    {
+      "@type": "Organization",
+      "name": "DopaBrain",
+      "url": "https://dopabrain.com/",
+      "sameAs": [
+        "https://github.com/swp1234",
+        "https://dev.to/woodori1234max",
+        "https://disquiet.io/products/dopabrain"
+      ]
     }
-    </script>
+  ]
+}
+</script>
     <link rel="apple-touch-icon" href="https://dopabrain.com/portal/icon-512.png">
     <meta name="theme-color" content="#E3ECF1">
     <link rel="stylesheet" id="dopabrain-theme-d-css" href="/portal/css/theme-d.css?v=20261223c">
@@ -467,13 +422,13 @@
         <p id="share-status" class="status" aria-live="polite"></p>
         <div class="next-step-card" id="next-step-card">
           <p class="next-step-label" id="next-step-label" data-i18n="nextStep.highLabel">Recommended Next Step</p>
-          <h3 class="next-step-title" id="next-step-title" data-i18n="nextStep.highTitle">Stress Resilience &amp; Response Type</h3>
-          <p class="next-step-desc" id="next-step-desc" data-i18n="nextStep.highDesc">High fluid reasoning thrives under pressure. Explore your autonomic reaction to overload with a body heatmap in Stress Type.</p>
+          <h3 class="next-step-title" id="next-step-title" data-i18n="nextStep.highTitle">Stress Level Check</h3>
+          <p class="next-step-desc" id="next-step-desc" data-i18n="nextStep.highDesc">Measure your stress level</p>
           <a
             href="/stress-check/?lang=en"
             class="next-step-cta primary-button"
             id="next-step-cta"
-            data-related-route="/stress-type/"
+            data-related-route="/stress-check/"
             
             >Stress Level Check →</a
           >
